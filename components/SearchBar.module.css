@@ -1,0 +1,17 @@
+.wrapper { 
+    display: flex; 
+    gap: .5rem; 
+    align-items: center; 
+}
+.input {
+  flex: 1; 
+  padding: .75rem 1rem; 
+  border: 1px solid #ddd; 
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.input:focus {
+  outline: none;
+  border-color: #c7d2fe;
+  box-shadow: 0 0 0 3px rgba(99,102,241,.15);
+}
